@@ -1,0 +1,1 @@
+This page briefly explains how to setup the code and start annotating.
