@@ -8,8 +8,10 @@ This page briefly explains how to setup and start annotating.
 # Web App
 Two apps, namely the web app and the web service need to be running. After cloning this repository to your local drive, change your directory to "app" folder containing angular 5 site and issue the following commands which will download the required dependencies and build the angular app in a sub folder called "dist"
 
-`npm install`
-`ng build`
+```bash
+$ npm install
+$ ng build
+```
 
 To serve files through the "dist" folder you can use any web server, if you are on *nix a box then apache or nginx or if you're on windows then [mongoose](https://github.com/cesanta/mongoose) or any other of your choice. Web app is ready for action!
 
