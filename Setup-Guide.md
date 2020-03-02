@@ -18,7 +18,7 @@ To serve files through the "dist" folder you can use any web server, if you are 
 # Web service
 Install the following packages 
 
-`pip3 install pillow scikit-image cryptography flask flask-compress flask-cors psutil paho-mqtt`
+`pip3 install pillow scikit-image cryptography flask flask-compress flask-cors psutil paho-mqtt pyyaml netifaces`
 
 and issue the command **python3 imanno.py** to run the service. Before running, you have to configure the location of database in **imanno.yaml** configuration file. The sqlite database file can be found inside the **"repository root/db"** folder.
 
