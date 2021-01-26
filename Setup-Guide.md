@@ -1,4 +1,5 @@
-This page briefly explains how to setup and start annotating.
+Instructions on this page pertain to starting the services in non docker environment for debugging/development or enhancement purposes.
+The recommended way to run the app is using docker.
 
 # Prerequisites
 1. [NodeJS](https://nodejs.org/en/)
