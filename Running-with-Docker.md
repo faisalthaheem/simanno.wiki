@@ -1,4 +1,4 @@
-The easiest way to run is using Docker. Please install docker for your platform. This guide assumes you are on windows and makes references to shell scripts to do some behind the scenes setup. If you intend to run on Windows please open an issue and I'll be glad to provide with windows scripts to do the same.
+The easiest way to run is using Docker. Please install docker for your platform. This guide assumes you are on linux and makes references to shell scripts to do some behind the scenes setup. If you intend to run on Windows please open an issue and I'll be glad to provide with windows scripts to do the same.
 
 ```bash
 $ git clone https://github.com/faisalthaheem/simanno
